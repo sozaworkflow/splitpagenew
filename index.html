@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Erick Soza | Free Workout Plans</title>
+  <meta name="description" content="Free 3, 4, and 5 day workout plans by Erick Soza (@sozafe). Mobile-friendly landing page with training advice and nutrition basics." />
+  <meta property="og:title" content="Erick Soza | Free Workout Plans" />
+  <meta property="og:description" content="Grab a free plan and learn the method. Simple, effective, mobile-first." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{
+      --bg: #f5f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #3b82f6; /* light blue */
+      --accent-2: #93c5fd; /* subtle accent blue */
+      --ring: rgba(59,130,246,.35);
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(0,0,0,.06);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:880px;margin-inline:auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+    .id{display:flex;align-items:center;gap:14px}
+    .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 4px 12px rgba(59,130,246,.2)}
+    .title h1{font-size:1.25rem;margin:0;letter-spacing:.2px}
+    .title p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+    .cta{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;box-shadow:0 6px 18px var(--ring);border:1px solid rgba(59,130,246,.2)}
+    .btn.secondary{background:#e0f2fe;color:var(--text);border:1px solid #bae6fd}
+
+    .card{background:var(--card);border:1px solid #e5e7eb;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card h2{margin:0 0 10px;font-size:1.1rem}
+
+    .plans{margin-top:16px}
+    .accordion{display:grid;gap:12px}
+    .acc{border-radius:14px;border:1px solid #e5e7eb;overflow:hidden;background:#ffffff}
+    .acc summary{list-style:none;cursor:pointer;padding:16px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;letter-spacing:.2px;background:#f0f9ff}
+    .acc summary::-webkit-details-marker{display:none}
+    .label{display:flex;align-items:center;gap:10px}
+    .badge{font-size:.72rem;color:#fff;background:var(--accent);padding:4px 8px;border-radius:999px;font-weight:700}
+    .pending{background:#e5e7eb;color:var(--muted)}
+    .chev{transition:transform .25s ease}
+    details[open] .chev{transform:rotate(180deg)}
+
+    .acc .content{padding:0 16px 16px}
+    .split-list{display:grid;gap:12px;margin-top:10px}
+    .day{padding:12px;border-radius:12px;background:#f9fafb;border:1px solid #e5e7eb}
+    .day h3{margin:0 0 6px;font-size:1rem}
+    .exs{margin:0;padding-left:18px;line-height:1.6}
+
+    .grid{display:grid;gap:14px;margin-top:18px}
+    @media (min-width:720px){ .grid{grid-template-columns:1fr 1fr} }
+    .info{padding:16px}
+    .info p{color:var(--muted);margin:.4rem 0}
+    .tag{display:inline-block;font-size:.7rem;color:var(--muted);border:1px dashed #cbd5e1;padding:6px 10px;border-radius:999px;margin-top:8px;background:#f8fafc}
+
+    footer{margin:28px 0 12px;color:var(--muted);font-size:.9rem;text-align:center}
+    footer a{color:var(--muted)}
+    .acc summary{min-height:56px}
+  </style>
+</head>
+<body>
+<div class="wrap">
+    <header>
+      <div class="id">
+        <div class="avatar" aria-hidden="true"></div>
+        <div class="title">
+          <h1>Erick Soza</h1>
+          <p>@sozafe • Free workout plans</p>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://instagram.com/sozafe" target="_blank" rel="noopener">Follow on Instagram</a>
+        <a class="btn secondary" href="#advice">Training Advice</a>
+      </div>
+    </header>
+
+    <section class="card plans" aria-labelledby="plans-title">
+      <div style="padding:16px 16px 6px;border-bottom:1px solid rgba(255,255,255,.06)">
+        <h2 id="plans-title">Choose Your Plan</h2>
+        <p style="margin:6px 0 0;color:var(--muted)">Tap to view the split. 3 & 4 day plans are coming soon.</p>
+      </div>
+      <div class="accordion" style="padding:14px">
+        <!-- 3 Day (Pending) -->
+        <details class="acc" disabled>
+          <summary>
+            <span class="label"><span class="badge pending">Pending</span> 3-Day Split</span>
+            <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="content">
+            <p class="tag">Details coming soon</p>
+          </div>
+        </details>
+
+        <!-- 4 Day (Pending) -->
+        <details class="acc" disabled>
+          <summary>
+            <span class="label"><span class="badge pending">Pending</span> 4-Day Split</span>
+            <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="content">
+            <p class="tag">Details coming soon</p>
+          </div>
+        </details>
+
+        <!-- 5 Day Split -->
+        <details class="acc" open>
+          <summary>
+            <span class="label"><span class="badge">Ready</span> 5-Day Split</span>
+            <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="content">
+            <div class="split-list">
+              <div class="day">
+                <h3>Day 1 — Push</h3>
+                <ul class="exs">
+                  <li>Dumbbell Bench Press — <strong>3×5–9</strong></li>
+                  <li>Incline Dumbbell Bench Press — <strong>3×5–9</strong></li>
+                  <li>Shoulder Press — <strong>3×8–12</strong></li>
+                  <li>Chest Flys — <strong>3×5–9</strong></li>
+                  <li>Overhead Extension — <strong>3×5–9</strong></li>
+                  <li>Tricep Pushdown — <strong>3×5–9</strong></li>
+                  <li>Lateral Raise — <strong>3×8–12</strong></li>
+                </ul>
+              </div>
+
+              <div class="day">
+                <h3>Day 2 — Pull</h3>
+                <ul class="exs">
+                  <li>Lat Pulldown — <strong>3×5–9</strong></li>
+                  <li>Lat Row — <strong>3×5–9</strong></li>
+                  <li>Upper Back Row — <strong>3×5–9</strong></li>
+                  <li>EZ Curl Bar — <strong>3×6–12</strong></li>
+                  <li>Preacher Curl — <strong>3×6–12</strong></li>
+                  <li>Lat Pullover — <strong>3×5–9</strong></li>
+                  <li>Rear Delt Flys — <strong>3×5–9</strong></li>
+                </ul>
+              </div>
+
+              <div class="day">
+                <h3>Day 3 — Legs</h3>
+                <ul class="exs">
+                  <li>Hack Squat — <strong>3×5–9</strong></li>
+                  <li>Leg Press (optional) — <strong>3×5–9</strong></li>
+                  <li>Leg Extension — <strong>3×6–12</strong></li>
+                  <li>Hamstring Curls — <strong>3×6–12</strong></li>
+                  <li>Calf Raises — <strong>3×5–9</strong></li>
+                </ul>
+              </div>
+
+              <div class="day">
+                <h3>Day 4 — To Be Announced</h3>
+                <p class="tag">Will be added soon</p>
+              </div>
+
+              <div class="day">
+                <h3>Day 5 — To Be Announced</h3>
+                <p class="tag">Will be added soon</p>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="advice" class="grid">
+      <div class="card info">
+        <h2>How to Train (Quick Start)</h2>
+        <p><strong>Intensity:</strong> Work in the target rep range. Stop 0–2 reps from failure on most sets; push one top set hard.</p>
+        <p><strong>Progression:</strong> Add reps until you hit the top of the range, then add a small amount of weight.</p>
+        <p><strong>Form:</strong> Control the negative (2–3s), brief pause where safe, then drive up powerfully.</p>
+        <span class="tag">Movement tutorial videos will be embedded here later.</span>
+      </div>
+      <div class="card info">
+        <h2>Nutrition (Basics)</h2>
+        <p><strong>Protein:</strong> ~0.8–1g per lb bodyweight per day.</p>
+        <p><strong>Calories:</strong> Cut = small deficit; Bulk = small surplus. Keep it steady for 2+ weeks before changing.</p>
+        <p><strong>Habits:</strong> 80% whole foods, hydrate, 7–9 hrs sleep.</p>
+        <span class="tag">Macros guide & meal ideas coming soon.</span>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Video placeholders">
+      <div class="card info">
+        <h2>Form Library (Coming Soon)</h2>
+        <p>Short, no-fluff demos for each exercise. This space will hold the embeds.</p>
+        <span class="tag">Planned: YouTube / Instagram Reels</span>
+      </div>
+      <div class="card info">
+        <h2>FAQs</h2>
+        <p><strong>Equipment:</strong> Works in most commercial gyms.
+        <br/><strong>Time:</strong> ~60–90 minutes per session.
+        <br/><strong>Warm-up:</strong> 5–8 min light cardio + 2–3 ramp-up sets.</p>
+      </div>
+    </section>
+
+    <footer>
+      Built by Erick Soza • <a href="https://instagram.com/sozafe" target="_blank" rel="noopener">@sozafr</a>
+    </footer>
+  </div>
+
+  <script>
+    // Improve summary focus outlines & tap area
+    document.querySelectorAll('summary').forEach(sm => {
+      sm.addEventListener('keydown', (e)=>{
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); sm.click(); }
+      });
+      sm.setAttribute('tabindex','0');
+      sm.style.outline = 'none';
+      sm.addEventListener('focus', ()=> sm.parentElement.style.boxShadow = '0 0 0 2px var(--ring)');
+      sm.addEventListener('blur',  ()=> sm.parentElement.style.boxShadow = 'none');
+    });
+
+    // Respect disabled details (for pending plans)
+    document.querySelectorAll('details[disabled] summary').forEach(s=>{
+      s.style.opacity = .6;
+      s.style.cursor = 'not-allowed';
+      s.addEventListener('click', (e)=> e.preventDefault());
+      s.addEventListener('keydown', (e)=> e.preventDefault());
+      const note = document.createElement('div');
+      note.className = 'content';
+      note.innerHTML = '<p class="tag">This plan is pending and will unlock soon.</p>';
+      s.parentElement.appendChild(note);
+    });
+  </script>
+</body>
+</html>
